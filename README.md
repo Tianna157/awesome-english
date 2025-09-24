@@ -3,3 +3,5 @@
 # Hello GitHub!
 This is my first repository. I’m learning GitHub step by step.
 Updated README with personal message
+This line was added in my practice branch!
+Added a line in practice branch
